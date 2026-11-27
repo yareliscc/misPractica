@@ -1,2 +1,4 @@
 # misPractica
 practicas de cursos y otros
+
+se crea base de desarrollo con https://spring.io/projects/spring-boot/ 
